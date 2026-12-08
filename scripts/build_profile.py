@@ -24,6 +24,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 README = ROOT / "README.md"
 CARDS = ROOT / "cards"
+# Repositories shown first on the profile, in this order; the rest follow by stars and recency.
+FEATURED = ["chaintrail", "rtguard", "rayzo"]
 DATA = ROOT / "data" / "profile.json"
 PHOTO = ROOT / "assets" / "photo.jpg"
 
@@ -31,13 +33,13 @@ USER = os.environ.get("GH_USER", "zairithm")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 
 NAME = "Mo Zaid"
-ROLE = "Rust Developer"
-ABOUT = "I build backend apps and Solana projects in Rust."
+ROLE = "Rust & Systems Developer"
+ABOUT = "I build systems, security and backend tools in Rust, C and Python."
 PLACE = "Aligarh, India"
-CHIPS = ["Rust", "Tokio", "Axum", "Solana", "Anchor"]
+CHIPS = ["Rust", "C", "Python", "Tokio", "Axum"]
 STACK = [
     ("Rust", ["Rust", "Cargo", "Tokio", "Axum", "Serde", "Solana", "Anchor"]),
-    ("Also", ["Python", "PyTorch", "Solidity", "C++", "Git", "Linux"]),
+    ("Also", ["C", "Python", "QNX", "PyTorch", "Solidity", "Git", "Linux"]),
 ]
 
 W = 840
@@ -96,6 +98,8 @@ def fetch_repos():
                     "lang": r.get("language") or "", "stars": r["stargazers_count"], "pushed": r["pushed_at"]})
     out.sort(key=lambda r: r["pushed"], reverse=True)   # newest first...
     out.sort(key=lambda r: r["stars"], reverse=True)    # ...then most-starred on top (stable sort)
+    rank = {n.lower(): i for i, n in enumerate(FEATURED)}
+    out.sort(key=lambda r: rank.get(r["name"].lower(), len(rank)))  # featured repos first
     return out
 
 
