@@ -1,6 +1,6 @@
 {
  "calendar": {
-  "total": 167,
+  "total": 176,
   "weeks": [
    [
     {
@@ -1934,6 +1934,11 @@
     },
     {
      "date": "2026-12-07",
+     "n": 9,
+     "lvl": "THIRD_QUARTILE"
+    },
+    {
+     "date": "2026-12-08",
      "n": 0,
      "lvl": "NONE"
     }
@@ -1948,6 +1953,14 @@
    "lang": "TypeScript",
    "stars": 1,
    "pushed": "2026-12-05T12:45:39Z"
+  },
+  {
+   "name": "chaintrail",
+   "url": "https://github.com/zairithm/chaintrail",
+   "desc": "Who really bought that token? Solana launch forensics on a Relate (Neo4j) graph: native, in-browser WASM, and over MCP.",
+   "lang": "Rust",
+   "stars": 0,
+   "pushed": "2026-12-07T15:41:21Z"
   },
   {
    "name": "rtguard",
