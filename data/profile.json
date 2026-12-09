@@ -1,6 +1,6 @@
 {
  "calendar": {
-  "total": 186,
+  "total": 187,
   "weeks": [
    [
     {
@@ -1940,6 +1940,11 @@
     {
      "date": "2026-12-08",
      "n": 2,
+     "lvl": "FIRST_QUARTILE"
+    },
+    {
+     "date": "2026-12-09",
+     "n": 1,
      "lvl": "FIRST_QUARTILE"
     }
    ]
