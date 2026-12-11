@@ -1,6 +1,6 @@
 {
  "calendar": {
-  "total": 199,
+  "total": 208,
   "weeks": [
    [
     {
@@ -1949,8 +1949,13 @@
     },
     {
      "date": "2026-12-10",
-     "n": 9,
-     "lvl": "THIRD_QUARTILE"
+     "n": 13,
+     "lvl": "FOURTH_QUARTILE"
+    },
+    {
+     "date": "2026-12-11",
+     "n": 5,
+     "lvl": "SECOND_QUARTILE"
     }
    ]
   ]
@@ -1962,7 +1967,7 @@
    "desc": "Who really bought that token? Solana launch forensics on a Relate (Neo4j) graph: native, in-browser WASM, and over MCP.",
    "lang": "Rust",
    "stars": 0,
-   "pushed": "2026-12-08T13:34:36Z"
+   "pushed": "2026-12-11T06:29:26Z"
   },
   {
    "name": "rtguard",
@@ -1994,7 +1999,7 @@
    "desc": "NyayaDesk: every headline on trial. A manipulation-resistant multi-agent AI research desk for Indian stocks (promptwaves / PromptWars x jsmyn.labs)",
    "lang": "Python",
    "stars": 0,
-   "pushed": "2026-12-10T13:33:04Z"
+   "pushed": "2026-12-11T06:07:50Z"
   },
   {
    "name": "rust-kv-store",
