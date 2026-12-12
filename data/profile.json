@@ -1,6 +1,6 @@
 {
  "calendar": {
-  "total": 208,
+  "total": 203,
   "weeks": [
    [
     {
@@ -1923,7 +1923,7 @@
     {
      "date": "2026-12-05",
      "n": 8,
-     "lvl": "SECOND_QUARTILE"
+     "lvl": "THIRD_QUARTILE"
     }
    ],
    [
@@ -1934,8 +1934,8 @@
     },
     {
      "date": "2026-12-07",
-     "n": 17,
-     "lvl": "FOURTH_QUARTILE"
+     "n": 9,
+     "lvl": "THIRD_QUARTILE"
     },
     {
      "date": "2026-12-08",
@@ -1945,7 +1945,7 @@
     {
      "date": "2026-12-09",
      "n": 4,
-     "lvl": "FIRST_QUARTILE"
+     "lvl": "SECOND_QUARTILE"
     },
     {
      "date": "2026-12-10",
@@ -1956,6 +1956,11 @@
      "date": "2026-12-11",
      "n": 5,
      "lvl": "SECOND_QUARTILE"
+    },
+    {
+     "date": "2026-12-12",
+     "n": 3,
+     "lvl": "FIRST_QUARTILE"
     }
    ]
   ]
@@ -1967,7 +1972,7 @@
    "desc": "Who really bought that token? Solana launch forensics on a Relate (Neo4j) graph: native, in-browser WASM, and over MCP.",
    "lang": "Rust",
    "stars": 0,
-   "pushed": "2026-12-11T06:29:26Z"
+   "pushed": "2026-12-11T20:07:16Z"
   },
   {
    "name": "rtguard",
