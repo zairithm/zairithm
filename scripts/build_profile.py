@@ -25,7 +25,7 @@ ROOT = Path(__file__).resolve().parent.parent
 README = ROOT / "README.md"
 CARDS = ROOT / "cards"
 # Repositories shown first on the profile, in this order; the rest follow by stars and recency.
-FEATURED = ["chaintrail", "rtguard", "rayzo"]
+FEATURED = ["chaintrail", "rtguard", "rust-kv-store"]
 DATA = ROOT / "data" / "profile.json"
 PHOTO = ROOT / "assets" / "photo.jpg"
 
