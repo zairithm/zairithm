@@ -1973,12 +1973,12 @@
    "pushed": "2026-12-06T09:53:37Z"
   },
   {
-   "name": "rayzo",
-   "url": "https://github.com/zairithm/rayzo",
-   "desc": "RAYZO - AI lung X-ray screening with doctor sign-off and a Solana audit layer",
-   "lang": "JavaScript",
+   "name": "rust-kv-store",
+   "url": "https://github.com/zairithm/rust-kv-store",
+   "desc": "Persistent key-value store written from scratch in Rust",
+   "lang": "Rust",
    "stars": 0,
-   "pushed": "2026-12-05T08:18:47Z"
+   "pushed": "2026-11-20T19:20:37Z"
   },
   {
    "name": "MediVerse-AI",
@@ -2013,12 +2013,12 @@
    "pushed": "2026-12-11T06:07:50Z"
   },
   {
-   "name": "rust-kv-store",
-   "url": "https://github.com/zairithm/rust-kv-store",
-   "desc": "Persistent key-value store written from scratch in Rust",
-   "lang": "Rust",
+   "name": "rayzo",
+   "url": "https://github.com/zairithm/rayzo",
+   "desc": "RAYZO - AI lung X-ray screening with doctor sign-off and a Solana audit layer",
+   "lang": "JavaScript",
    "stars": 0,
-   "pushed": "2026-11-20T19:20:37Z"
+   "pushed": "2026-12-05T08:18:47Z"
   },
   {
    "name": "axum-notes-api",
