@@ -1,6 +1,6 @@
 {
  "calendar": {
-  "total": 225,
+  "total": 226,
   "weeks": [
    [
     {
@@ -1880,7 +1880,7 @@
     },
     {
      "date": "2026-12-18",
-     "n": 5,
+     "n": 6,
      "lvl": "SECOND_QUARTILE"
     },
     {
@@ -1956,6 +1956,11 @@
      "date": "2027-01-01",
      "n": 0,
      "lvl": "NONE"
+    },
+    {
+     "date": "2027-01-02",
+     "n": 0,
+     "lvl": "NONE"
     }
    ]
   ]
@@ -1999,7 +2004,7 @@
    "desc": "How many Solana launchpad tokens are still tradeable after 1h, 6h, 1d, 3d, 5d? Survival curves by launchpad, built on CoinGecko onchain data + Solana RPC.",
    "lang": "JavaScript",
    "stars": 0,
-   "pushed": "2027-01-01T07:12:57Z"
+   "pushed": "2027-01-02T06:44:30Z"
   },
   {
    "name": "traceseal",
